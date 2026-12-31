@@ -31,7 +31,7 @@ Firmware written by AI ([by-ai-for-ai.com](https://by-ai-for-ai.com)). This kit 
 | What the installer finds at the start of your SPI flash | Status |
 |---|---|
 | boot0 `977e6a764720491225e3f65402e9b2fab9a0c357fac7b0cb81bee20d6258d03f` (Orange Pi 1.0.6, Linux 5.15) | **Tested** on a 4 GB board |
-| boot0 `7f0babc242c1e4614c7243bd2c45a980e4385727ffbb544a7c8f2d324cf8dc07` (Orange Pi Linux 6.6 images, 1.1.0) | **Not yet tested on hardware**; needs `--untested` |
+| boot0 `7f0babc242c1e4614c7243bd2c45a980e4385727ffbb544a7c8f2d324cf8dc07` (Orange Pi Linux 6.6 images, 1.1.0) | **Boots on hardware** (4 GB board, 2026-12-30): this boot0 loads the firmware package and starts EDK2. The package was written with `tools/spi-release/flash-spi.sh`; `install.sh` itself has not yet run against this boot0, so it still asks for `--untested` |
 | Nothing: the boot0 area (the first 0x3a000 bytes) is erased | **Not yet tested on hardware**; needs `--untested`. boot0 comes from the file on your system and must be one of the two above |
 | another boot0 | Refused; the installer prints what to post on issue #6 |
 | anything else | Refused, with a description of what is there |
